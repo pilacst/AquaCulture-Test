@@ -1,0 +1,50 @@
+@AquaCulture.CreativeSoftware.WebApi_HostAddress = http://localhost:5180
+
+GET {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/fishfarm/getbyid/10
+Accept: application/json
+
+###
+
+GET {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/worker/getbyid/1
+Accept: application/json
+
+###
+
+POST {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/fishfarm/createFishFarm
+Accept: application/json
+Content-Type: application/json
+
+{
+"name": "Nayanajith",
+"gpsLatitude": 6.9934,
+"gpsLongitude": 81.0550,
+"numberOfCages": 12,
+"hasBarge": true,
+"pictureUrl": "imagepath.png"
+}
+
+###
+
+GET {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/worker/getbyid/1
+Accept: application/json
+
+###
+
+POST {{AquaCulture.CreativeSoftware.WebApi_HostAddress}}/worker/createWorker
+Accept: application/json
+Content-Type: application/json
+
+{
+  "name": "Sampath",
+  "pictureUrl": "https://example.com/images/sampath.jpg",
+  "age": 38,
+  "email": "sampath.m@example.com",
+  "position": 1,
+  "certifiedUntil": "2026-12-31T00:00:00Z",
+  "fishFarmId": 11
+}
